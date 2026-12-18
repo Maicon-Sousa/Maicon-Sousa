@@ -68,3 +68,7 @@ Olá! Sou **Maicon Pontes**, **Desenvolvedor Fullstack**, Meu GitHub é uma mist
 <p data-importer="text" align="left">Hello World!!</p>
 
 ###
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/Maicon-Sousa/Maicon-Sousa/snake-output/snake.svg" alt="Snake animation" />
+
+###
