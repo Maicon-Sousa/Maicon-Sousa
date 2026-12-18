@@ -1,7 +1,5 @@
 <div align="center">
-  <img width="626" height="351" alt="image" src="https://github.com/user-attachments/assets/44e345f2-d4b3-4b5a-8d15-fd07959873fa" />
-
-
+  <img width="735" height="420" alt="image" src="https://github.com/user-attachments/assets/8ad3fa66-b10c-4b2b-90a4-52e131256bc9" />
 </div>
 
 **Maicon Pontes**
