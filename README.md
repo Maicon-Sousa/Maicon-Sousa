@@ -1,8 +1,10 @@
 <div align="center">
-  <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/b23453a1-2280-4cdf-bb21-cf29be1e025d" />
+  <img width="626" height="351" alt="image" src="https://github.com/user-attachments/assets/44e345f2-d4b3-4b5a-8d15-fd07959873fa" />
+
+
 </div>
 
-### 'Maicon Pontes'
+**Maicon Pontes**
 
 Olá! Sou **Maicon Pontes**, **Desenvolvedor Fullstack**, Meu GitHub é uma mistura de ideias, café e muita vontade de criar. Sinta-se em casa! ☕
 
